@@ -1,3 +1,14 @@
+> [!Important]
+> Project is on hold for rest of 2026. I am taking a break for little while. The break might spill to first quarter of 2027.
+
+> [!Warning]
+> **Free and Open-Source Android is under threat.**
+>
+> Google will turn Android into a locked-down platform, restricting your essential freedom to install apps of your choice. Make your voice heard
+>
+> [**Keep Android Open**](https://keepandroidopen.org/).
+
+
 <p align="center">
   <img src="public/logo.svg" alt="Video Downloader logo" width="80" height="80" />
 </p>
